@@ -213,6 +213,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 
 ### Security & Systems
 
+- [agent-rules-audit](https://github.com/webinstudio-plugins/webin-agent-rules-guard/tree/main/skills/agent-rules-audit) - Audit `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and `SKILL.md` files for invisible Unicode Tag-Block (`U+E0000`) & BiDi backdoors, indirect prompt injection, exfiltration commands, hardcoded secrets, and token budget bloat (MIT, zero-dependency CLI & SARIF CI gate).
 - [computer-forensics](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics) - Digital forensics analysis and investigation techniques.
 - [file-deletion](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion) - Secure file deletion and data sanitization methods.
 - [metadata-extraction](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction) - Extract and analyze file metadata for forensic purposes.
